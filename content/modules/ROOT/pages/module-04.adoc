@@ -43,8 +43,8 @@ The next step is to import the OpenSCAP client Ansible role and variables into R
 
 [source,bash,run]
 ----
-hammer ansible roles import --proxy-id 1 --role-names theforeman.foreman_scap_client
-hammer ansible variables import --proxy-id 1
+hammer ansible roles import --proxy-id 2 --role-names theforeman.foreman_scap_client
+hammer ansible variables import --proxy-id 2
 ----
 
 ====
