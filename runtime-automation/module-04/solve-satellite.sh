@@ -5,8 +5,8 @@ echo "Solving module-04" >> /tmp/progress.log
 hammer scap-content bulk-upload --type default
 
 # Import the OpenSCAP client Ansible role and variables
-hammer ansible roles import --proxy-id 1 --role-names theforeman.foreman_scap_client
-hammer ansible variables import --proxy-id 1
+hammer ansible roles import --proxy-id 2 --role-names theforeman.foreman_scap_client
+hammer ansible variables import --proxy-id 2
 
 # Import the STIG sshd tailoring file
 hammer tailoring-file create \
